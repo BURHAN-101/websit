@@ -1,0 +1,283 @@
+{
+  "products": [
+    {
+      "id": "p001",
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "category": "Electronics",
+      "subcategory": "Audio",
+      "price": 349.99,
+      "originalPrice": 399.99,
+      "rating": 4.8,
+      "reviewCount": 2847,
+      "stock": 42,
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600",
+        "https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?w=600"
+      ],
+      "description": "Industry-leading noise canceling with Dual Noise Sensor technology. Next-level music with 30-hour battery life and Multipoint Connection.",
+      "features": ["30-hour battery", "Multipoint Connection", "Touch Sensor Controls", "Speak-to-Chat technology"],
+      "tags": ["bestseller", "deal"],
+      "brand": "Sony",
+      "sku": "WH1000XM5/B"
+    },
+    {
+      "id": "p002",
+      "name": "Apple MacBook Air 15\" M3",
+      "category": "Electronics",
+      "subcategory": "Laptops",
+      "price": 1299.00,
+      "originalPrice": 1299.00,
+      "rating": 4.9,
+      "reviewCount": 1203,
+      "stock": 15,
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600",
+        "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=600"
+      ],
+      "description": "Supercharged by the M3 chip, MacBook Air 15 inch is the world's best consumer laptop. With an expansive Liquid Retina display and all-day battery life.",
+      "features": ["Apple M3 chip", "18-hour battery", "15.3-inch Liquid Retina display", "8GB/16GB RAM options"],
+      "tags": ["new"],
+      "brand": "Apple",
+      "sku": "MQKR3LL/A"
+    },
+    {
+      "id": "p003",
+      "name": "Ergonomic Office Chair Pro",
+      "category": "Furniture",
+      "subcategory": "Seating",
+      "price": 549.00,
+      "originalPrice": 699.00,
+      "rating": 4.6,
+      "reviewCount": 892,
+      "stock": 28,
+      "images": [
+        "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=600",
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600"
+      ],
+      "description": "Designed for long hours of comfortable work. Fully adjustable lumbar support, breathable mesh back, and 4D armrests.",
+      "features": ["Lumbar support", "Adjustable armrests", "Mesh back", "5-year warranty"],
+      "tags": ["deal"],
+      "brand": "ErgoPlus",
+      "sku": "EP-CHAIR-PRO"
+    },
+    {
+      "id": "p004",
+      "name": "Nike Air Max 270 Sneakers",
+      "category": "Fashion",
+      "subcategory": "Footwear",
+      "price": 129.99,
+      "originalPrice": 160.00,
+      "rating": 4.5,
+      "reviewCount": 3421,
+      "stock": 64,
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+        "https://images.unsplash.com/photo-1556906781-9a412961a28c?w=600"
+      ],
+      "description": "Max Air cushioning for all-day comfort. The Nike Air Max 270 features Nike's biggest heel Air unit yet for a super-soft ride.",
+      "features": ["Max Air heel unit", "Breathable mesh upper", "Rubber outsole", "Available in 8 colors"],
+      "tags": ["bestseller"],
+      "brand": "Nike",
+      "sku": "AH8050-002"
+    },
+    {
+      "id": "p005",
+      "name": "Instant Pot Duo 7-in-1",
+      "category": "Kitchen",
+      "subcategory": "Appliances",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "rating": 4.7,
+      "reviewCount": 5632,
+      "stock": 87,
+      "images": [
+        "https://images.unsplash.com/photo-1585515320310-259814833e62?w=600",
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600"
+      ],
+      "description": "7-in-1 multi-use programmable pressure cooker, slow cooker, rice cooker, steamer, sauté pan, yogurt maker, and warmer.",
+      "features": ["7-in-1 functionality", "6 quart capacity", "14 smart programs", "Delay Start"],
+      "tags": ["bestseller", "deal"],
+      "brand": "Instant Pot",
+      "sku": "IP-DUO60"
+    },
+    {
+      "id": "p006",
+      "name": "The Midnight Library — Hardcover",
+      "category": "Books",
+      "subcategory": "Fiction",
+      "price": 18.99,
+      "originalPrice": 24.99,
+      "rating": 4.4,
+      "reviewCount": 9871,
+      "stock": 213,
+      "images": [
+        "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600",
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600"
+      ],
+      "description": "Between life and death there is a library. A beautiful novel about all the choices that go into a life well lived by Matt Haig.",
+      "features": ["304 pages", "Hardcover edition", "Amazon Charts bestseller", "Book club pick"],
+      "tags": ["bestseller"],
+      "brand": "Canongate",
+      "sku": "978-0525559474"
+    },
+    {
+      "id": "p007",
+      "name": "Dyson V15 Detect Vacuum",
+      "category": "Home",
+      "subcategory": "Cleaning",
+      "price": 749.99,
+      "originalPrice": 749.99,
+      "rating": 4.7,
+      "reviewCount": 1456,
+      "stock": 19,
+      "images": [
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600",
+        "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600"
+      ],
+      "description": "Reveals the invisible. Scientifically proven to deep clean and intelligently optimizes performance with a laser that illuminates microscopic dust.",
+      "features": ["Laser dust detection", "60-min runtime", "LCD screen", "HEPA filtration"],
+      "tags": ["new"],
+      "brand": "Dyson",
+      "sku": "SV22DETECT"
+    },
+    {
+      "id": "p008",
+      "name": "Samsung 65\" 4K QLED TV",
+      "category": "Electronics",
+      "subcategory": "TVs",
+      "price": 1097.99,
+      "originalPrice": 1499.99,
+      "rating": 4.6,
+      "reviewCount": 734,
+      "stock": 8,
+      "images": [
+        "https://images.unsplash.com/photo-1593359677879-a4bb92f829e1?w=600",
+        "https://images.unsplash.com/photo-1461151304267-38535e780c79?w=600"
+      ],
+      "description": "Quantum HDR 4K delivers vivid color and contrast. The Neural Quantum Processor 4K transforms all your content to 4K resolution.",
+      "features": ["4K QLED panel", "120Hz refresh rate", "Dolby Atmos", "Smart TV with Tizen OS"],
+      "tags": ["deal"],
+      "brand": "Samsung",
+      "sku": "QN65Q80CAFXZA"
+    },
+    {
+      "id": "p009",
+      "name": "Levi's 511 Slim Fit Jeans",
+      "category": "Fashion",
+      "subcategory": "Clothing",
+      "price": 59.99,
+      "originalPrice": 69.99,
+      "rating": 4.3,
+      "reviewCount": 6234,
+      "stock": 156,
+      "images": [
+        "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600",
+        "https://images.unsplash.com/photo-1475178626620-a4d074967452?w=600"
+      ],
+      "description": "The Levi's 511 Slim Fit Jeans sits below the waist and fits slim through the thigh with a narrow leg opening.",
+      "features": ["Slim fit", "Stretch denim", "Available in 12 washes", "Machine washable"],
+      "tags": [],
+      "brand": "Levi's",
+      "sku": "04511-4891"
+    },
+    {
+      "id": "p010",
+      "name": "Nespresso Vertuo Pop Coffee Machine",
+      "category": "Kitchen",
+      "subcategory": "Appliances",
+      "price": 99.00,
+      "originalPrice": 129.00,
+      "rating": 4.5,
+      "reviewCount": 2109,
+      "stock": 45,
+      "images": [
+        "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600",
+        "https://images.unsplash.com/photo-1509785307050-d4066910ec1e?w=600"
+      ],
+      "description": "Meet the smallest Vertuo machine. Brew five different cup sizes with the touch of a button using Nespresso's unique Centrifusion technology.",
+      "features": ["5 cup sizes", "Centrifusion brewing", "27-second heat-up", "15 color options"],
+      "tags": ["new", "deal"],
+      "brand": "Nespresso",
+      "sku": "ENV90B"
+    },
+    {
+      "id": "p011",
+      "name": "Kindle Paperwhite (16GB)",
+      "category": "Electronics",
+      "subcategory": "E-Readers",
+      "price": 139.99,
+      "originalPrice": 159.99,
+      "rating": 4.8,
+      "reviewCount": 4521,
+      "stock": 73,
+      "images": [
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600",
+        "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=600"
+      ],
+      "description": "Now with a 6.8\" display and adjustable warm light. Our most popular Kindle ever, now thinner with USB-C and 3 months Kindle Unlimited.",
+      "features": ["6.8\" display", "Adjustable warm light", "10 weeks battery", "Waterproof IPX8"],
+      "tags": ["bestseller"],
+      "brand": "Amazon",
+      "sku": "B09TMF6742"
+    },
+    {
+      "id": "p012",
+      "name": "LEGO Technic Lamborghini Sián",
+      "category": "Toys",
+      "subcategory": "Building",
+      "price": 379.99,
+      "originalPrice": 379.99,
+      "rating": 4.9,
+      "reviewCount": 1087,
+      "stock": 22,
+      "images": [
+        "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600",
+        "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=600"
+      ],
+      "description": "Recreate all the striking details of this legendary supercar. 3,696 pieces that combine to produce one extraordinary collector's model.",
+      "features": ["3,696 pieces", "Working V12 engine", "Functional steering", "Ages 18+"],
+      "tags": ["new"],
+      "brand": "LEGO",
+      "sku": "42115"
+    }
+  ],
+  "orders": [
+    { "id": "ORD-2024-001", "userId": "u002", "userName": "Jane Smith", "items": [{"productId": "p001","name": "Sony WH-1000XM5","qty": 1,"price": 349.99}], "total": 377.49, "tax": 27.50, "status": "delivered", "date": "2024-01-15", "address": "123 Main St, New York, NY 10001" },
+    { "id": "ORD-2024-002", "userId": "u003", "userName": "Bob Johnson", "items": [{"productId": "p004","name": "Nike Air Max 270","qty": 2,"price": 129.99},{"productId": "p005","name": "Instant Pot Duo","qty": 1,"price": 79.99}], "total": 369.47, "tax": 29.50, "status": "shipped", "date": "2024-01-22", "address": "456 Oak Ave, Chicago, IL 60601" },
+    { "id": "ORD-2024-003", "userId": "u004", "userName": "Alice Brown", "items": [{"productId": "p002","name": "Apple MacBook Air","qty": 1,"price": 1299.00}], "total": 1402.11, "tax": 103.11, "status": "processing", "date": "2024-02-01", "address": "789 Pine St, San Francisco, CA 94101" },
+    { "id": "ORD-2024-004", "userId": "u005", "userName": "Charlie Wilson", "items": [{"productId": "p008","name": "Samsung 65\" QLED TV","qty": 1,"price": 1097.99}], "total": 1185.79, "tax": 87.80, "status": "delivered", "date": "2024-02-08", "address": "321 Elm St, Austin, TX 78701" },
+    { "id": "ORD-2024-005", "userId": "u002", "userName": "Jane Smith", "items": [{"productId": "p010","name": "Nespresso Vertuo Pop","qty": 1,"price": 99.00},{"productId": "p006","name": "The Midnight Library","qty": 2,"price": 18.99}], "total": 148.89, "tax": 11.91, "status": "delivered", "date": "2024-02-14", "address": "123 Main St, New York, NY 10001" },
+    { "id": "ORD-2024-006", "userId": "u006", "userName": "Eve Davis", "items": [{"productId": "p012","name": "LEGO Lamborghini","qty": 1,"price": 379.99}], "total": 410.39, "tax": 30.40, "status": "shipped", "date": "2024-02-19", "address": "654 Maple Dr, Seattle, WA 98101" },
+    { "id": "ORD-2024-007", "userId": "u003", "userName": "Bob Johnson", "items": [{"productId": "p007","name": "Dyson V15 Detect","qty": 1,"price": 749.99}], "total": 809.99, "tax": 60.00, "status": "processing", "date": "2024-02-23", "address": "456 Oak Ave, Chicago, IL 60601" },
+    { "id": "ORD-2024-008", "userId": "u007", "userName": "Frank Miller", "items": [{"productId": "p011","name": "Kindle Paperwhite","qty": 1,"price": 139.99},{"productId": "p009","name": "Levi's 511 Jeans","qty": 1,"price": 59.99}], "total": 215.97, "tax": 16.00, "status": "delivered", "date": "2024-03-01", "address": "987 Cedar Ln, Boston, MA 02101" }
+  ],
+  "users": [
+    { "id": "u001", "name": "Admin User", "email": "admin@nexus.com", "role": "admin", "avatar": "AU", "joined": "2023-06-01", "ordersCount": 0, "totalSpent": 0 },
+    { "id": "u002", "name": "Jane Smith", "email": "jane@example.com", "role": "customer", "avatar": "JS", "joined": "2023-08-15", "ordersCount": 2, "totalSpent": 526.38 },
+    { "id": "u003", "name": "Bob Johnson", "email": "bob@example.com", "role": "customer", "avatar": "BJ", "joined": "2023-09-22", "ordersCount": 2, "totalSpent": 1179.46 },
+    { "id": "u004", "name": "Alice Brown", "email": "alice@example.com", "role": "customer", "avatar": "AB", "joined": "2023-11-05", "ordersCount": 1, "totalSpent": 1402.11 },
+    { "id": "u005", "name": "Charlie Wilson", "email": "charlie@example.com", "role": "customer", "avatar": "CW", "joined": "2023-12-18", "ordersCount": 1, "totalSpent": 1185.79 },
+    { "id": "u006", "name": "Eve Davis", "email": "eve@example.com", "role": "customer", "avatar": "ED", "joined": "2024-01-03", "ordersCount": 1, "totalSpent": 410.39 },
+    { "id": "u007", "name": "Frank Miller", "email": "frank@example.com", "role": "customer", "avatar": "FM", "joined": "2024-02-10", "ordersCount": 1, "totalSpent": 215.97 }
+  ],
+  "salesData": [
+    { "month": "Aug", "revenue": 1240, "orders": 5 },
+    { "month": "Sep", "revenue": 2890, "orders": 11 },
+    { "month": "Oct", "revenue": 3450, "orders": 14 },
+    { "month": "Nov", "revenue": 5820, "orders": 23 },
+    { "month": "Dec", "revenue": 8340, "orders": 31 },
+    { "month": "Jan", "revenue": 4210, "orders": 16 },
+    { "month": "Feb", "revenue": 6180, "orders": 22 },
+    { "month": "Mar", "revenue": 4920, "orders": 18 }
+  ],
+  "categories": [
+    { "id": "electronics", "name": "Electronics", "icon": "Cpu", "color": "bg-blue-50 text-blue-700", "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=400" },
+    { "id": "fashion", "name": "Fashion", "icon": "Shirt", "color": "bg-pink-50 text-pink-700", "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=400" },
+    { "id": "furniture", "name": "Furniture", "icon": "Armchair", "color": "bg-amber-50 text-amber-700", "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400" },
+    { "id": "kitchen", "name": "Kitchen", "icon": "ChefHat", "color": "bg-green-50 text-green-700", "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400" },
+    { "id": "books", "name": "Books", "icon": "BookOpen", "color": "bg-purple-50 text-purple-700", "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=400" },
+    { "id": "toys", "name": "Toys", "icon": "Gamepad2", "color": "bg-orange-50 text-orange-700", "image": "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400" },
+    { "id": "home", "name": "Home", "icon": "Home", "color": "bg-teal-50 text-teal-700", "image": "https://images.unsplash.com/photo-1556909114-44e3e70034e2?w=400" }
+  ]
+}
