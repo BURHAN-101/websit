@@ -35,7 +35,7 @@ function NotFound() {
 
 export default function App() {
   return (
-    <BrowserRouter basename="/websit/">
+    <BrowserRouter>
       <AuthProvider>
         <ProductProvider>
           <CartProvider>
